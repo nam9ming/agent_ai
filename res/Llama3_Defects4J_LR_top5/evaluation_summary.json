@@ -1,0 +1,14 @@
+{
+  "metrics": {
+    "Top-1": 0,
+    "Top-3": 0,
+    "Top-5": 0,
+    "MRR": 0.0,
+    "MAP": 0.0,
+    "Total": 1
+  },
+  "top1_bugs": [],
+  "top3_bugs": [],
+  "top5_bugs": [],
+  "resolved_gt_path": "/mnt/c/Users/selab/Desktop/FlexFL_agent/flexfl/FlexFL/data/input/ground_truth/Defects4J/gt.json"
+}

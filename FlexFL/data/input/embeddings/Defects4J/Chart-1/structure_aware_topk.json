@@ -1,0 +1,124 @@
+{
+  "structure_aware_topk": [
+    {
+      "method": "org.jfree.chart.renderer.xy$XYSplineRenderer.solveTridiag(float[],float[],float[],float[],int)",
+      "semantic_similarity": 0.9734554290771484,
+      "struct_score": 0.9761419335977539,
+      "combined_score": 0.8100829393804025
+    },
+    {
+      "method": "org.jfree.chart.renderer.xy$XYDifferenceRenderer.areSeriesDisjoint(XYDataset)",
+      "semantic_similarity": 0.9719333052635193,
+      "struct_score": 0.9814229692589646,
+      "combined_score": 0.7304339574157905
+    },
+    {
+      "method": "org.jfree.chart.plot$SpiderWebPlot.draw(Graphics2D,Rectangle2D,Point2D,PlotState,PlotRenderingInfo)",
+      "semantic_similarity": 0.9691458940505981,
+      "struct_score": 1.0,
+      "combined_score": 0.6554703880190607
+    },
+    {
+      "method": "org.jfree.chart.plot.dial$DialValueIndicator.draw(Graphics2D,DialPlot,Rectangle2D,Rectangle2D)",
+      "semantic_similarity": 0.9686172008514404,
+      "struct_score": 1.0,
+      "combined_score": 0.6132035398230089
+    },
+    {
+      "method": "org.jfree.chart.demo$BarChartDemo1.createChart(CategoryDataset)",
+      "semantic_similarity": 0.9682328701019287,
+      "struct_score": 1.0,
+      "combined_score": 0.5824778761061947
+    },
+    {
+      "method": "org.jfree.data.general$DatasetUtilities.createConsolidatedPieDataset(PieDataset,Comparable,double,int)",
+      "semantic_similarity": 0.9669039249420166,
+      "struct_score": 1.0,
+      "combined_score": 0.4762341729067393
+    },
+    {
+      "method": "org.jfree.chart.axis$SegmentedTimeline.firstMondayAfter1900()",
+      "semantic_similarity": 0.9667176008224487,
+      "struct_score": 1.0,
+      "combined_score": 0.4613383253914228
+    },
+    {
+      "method": "org.jfree.chart.servlet$ServletUtilities.createTempDir()",
+      "semantic_similarity": 0.9664998650550842,
+      "struct_score": 1.0,
+      "combined_score": 0.4439312457454051
+    },
+    {
+      "method": "org.jfree.chart.plot$CombinedRangeCategoryPlot.draw(Graphics2D,Rectangle2D,Point2D,PlotState,PlotRenderingInfo)",
+      "semantic_similarity": 0.9660177230834961,
+      "struct_score": 1.0,
+      "combined_score": 0.40538597685500344
+    },
+    {
+      "method": "org.jfree.chart.axis$SegmentedTimeline.binarySearchExceptionSegments(Segment)",
+      "semantic_similarity": 0.9655216932296753,
+      "struct_score": 1.0,
+      "combined_score": 0.36573042886317225
+    },
+    {
+      "method": "org.jfree.data.statistics$Regression.getPolynomialRegression(XYDataset,int,int)",
+      "semantic_similarity": 0.9687379598617554,
+      "struct_score": 0.9661986432157215,
+      "combined_score": 0.35378921856210643
+    },
+    {
+      "method": "org.jfree.chart.plot$PiePlot.draw(Graphics2D,Rectangle2D,Point2D,PlotState,PlotRenderingInfo)",
+      "semantic_similarity": 0.9651622772216797,
+      "struct_score": 1.0,
+      "combined_score": 0.33699659632403
+    },
+    {
+      "method": "org.jfree.chart.axis$DateAxis.selectVerticalAutoTickUnit(Graphics2D,Rectangle2D,RectangleEdge)",
+      "semantic_similarity": 0.9650446772575378,
+      "struct_score": 1.0,
+      "combined_score": 0.3275949625595644
+    },
+    {
+      "method": "org.jfree.chart.axis$SegmentedTimeline.addBaseTimelineException(long)",
+      "semantic_similarity": 0.9649494290351868,
+      "struct_score": 1.0,
+      "combined_score": 0.31998025867937374
+    },
+    {
+      "method": "org.jfree.chart.editor$DefaultAxisEditor.DefaultAxisEditor(Axis)",
+      "semantic_similarity": 0.9647926092147827,
+      "struct_score": 1.0,
+      "combined_score": 0.3074431586113002
+    },
+    {
+      "method": "org.jfree.chart.renderer.category$StandardBarPainter.paintBar(Graphics2D,BarRenderer,int,int,boolean,RectangularShape,RectangleEdge)",
+      "semantic_similarity": 0.9646995067596436,
+      "struct_score": 1.0,
+      "combined_score": 0.30000000000000004
+    },
+    {
+      "method": "org.jfree.chart.editor$DefaultTitleEditor.DefaultTitleEditor(Title)",
+      "semantic_similarity": 0.9649227857589722,
+      "struct_score": 0.9955665813482253,
+      "combined_score": 0.28255895250744323
+    },
+    {
+      "method": "org.jfree.chart$ChartFactory.createMultiplePieChart(String,CategoryDataset,TableOrder,boolean)",
+      "semantic_similarity": 0.9671534299850464,
+      "struct_score": 0.9704993587984352,
+      "combined_score": 0.2613474989869717
+    },
+    {
+      "method": "org.jfree.chart.axis$SegmentedTimeline.newFifteenMinuteTimeline()",
+      "semantic_similarity": 0.9678199291229248,
+      "struct_score": 0.9623129175582067,
+      "combined_score": 0.2494649421375085
+    },
+    {
+      "method": "org.jfree.chart.renderer.category$BarRenderer3D.drawRangeGridline(Graphics2D,CategoryPlot,ValueAxis,Rectangle2D,double)",
+      "semantic_similarity": 0.9657158255577087,
+      "struct_score": 0.9789978210961983,
+      "combined_score": 0.21406713463282412
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+TOP_1: org.jfree.chart.renderer.xy$XYSplineRenderer.solveTridiag(float[],float[],float[],float[],int)
+TOP_2: org.jfree.chart.renderer.xy$XYDifferenceRenderer.areSeriesDisjoint(XYDataset)
+TOP_3: org.jfree.chart.plot$SpiderWebPlot.draw(Graphics2D,Rectangle2D,Point2D,PlotState,PlotRenderingInfo)
+TOP_4: org.jfree.chart.plot.dial$DialValueIndicator.draw(Graphics2D,DialPlot,Rectangle2D,Rectangle2D)
+TOP_5: org.jfree.chart.demo$BarChartDemo1.createChart(CategoryDataset)
